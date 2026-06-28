@@ -164,14 +164,6 @@ Notes:
 - Swagger endpoints are disabled in tests to keep the test runtime quieter and closer to focused application behaviour
 - a PostgreSQL-backed migration validation test is included for stronger schema confidence when Docker is available
 
-## Recruiter-Friendly Highlights
-
-- clear business domain beyond CRUD
-- finance-oriented calculation logic
-- API documentation and export capability for easy demos
-- realistic trade-offs around fees, repricing, and repayment schedules
-- modern Spring Boot 4 and Java 26 stack
-
 ## Future Enhancements
 
 - authentication and role-based access control
